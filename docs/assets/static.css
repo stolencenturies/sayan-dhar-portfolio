@@ -1,0 +1,42 @@
+
+/* Static GitHub Pages layout */
+
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-top: 1px solid var(--line);
+}
+
+.contact-links > a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 0;
+  border-bottom: 1px solid #aaa;
+  font-size: clamp(18px, 3vw, 30px);
+  font-weight: 900;
+  letter-spacing: -.05em;
+}
+
+.contact-links > a:hover {
+  opacity: .55;
+}
+
+.contact-links > a span {
+  font-size: 16px;
+}
+
+.contact-location {
+  margin-top: 28px;
+  color: #666;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .15em;
+}
+
+@media (max-width: 850px) {
+  .contact-links {
+    margin-top: 20px;
+  }
+}
