@@ -40,3 +40,30 @@
     margin-top: 20px;
   }
 }
+
+/* Relaybox demo link */
+
+.wheel-demo-link {
+  display: inline-block;
+  margin-left: 18px;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  transition: opacity .2s ease;
+}
+
+.wheel-demo-link:hover {
+  opacity: .55;
+}
+
+.wheel-demo-link[hidden] {
+  display: none;
+}
+
+.wheel-demo-link:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 5px;
+}

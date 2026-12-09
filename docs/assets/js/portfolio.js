@@ -13,6 +13,8 @@
       excerpt:
         'A full-stack webhook inbox for receiving, inspecting, filtering and replaying webhook events. Built with React, TypeScript, Node.js and Express.',
       url: 'https://github.com/stolencenturies/relaybox',
+      demoUrl:
+        'https://www.loom.com/share/1f6e6040ae9e49318cdc96c08470d801',
       image: 'assets/projects/relaybox/01-event-inbox.PNG'
     },
     {
@@ -20,6 +22,8 @@
       excerpt:
         'A custom WordPress clinic website with a private enquiry workflow and admin dashboard.',
       url: 'https://github.com/stolencenturies/everwell-clinic',
+      demoUrl:
+      'https://www.loom.com/share/d92edfe53e0b4b1cb6fef74fe237cf55',
       image: 'assets/projects/everwell-clinic/01-homepage.webp'
     },
     {
@@ -27,6 +31,8 @@
       excerpt:
         'A React and TypeScript sample crypto dashboard with simulated transactions, wallet interactions and data visualization.',
       url: 'https://github.com/stolencenturies/WalletFlow',
+      demoUrl:
+    'https://www.loom.com/share/967b06e85fb240d7864d50c83a8f2fd2',
       image: 'assets/projects/walletflow/01-dashboard.webp'
     },
     {
@@ -141,6 +147,21 @@
   const count = document.getElementById('wheel-count');
   const projectLink = document.getElementById('wheel-link');
 
+  // Create the demo link beside the existing project link.
+  let demoLink = document.getElementById('wheel-demo-link');
+
+  if (projectLink && !demoLink) {
+    demoLink = document.createElement('a');
+    demoLink.id = 'wheel-demo-link';
+    demoLink.className = 'wheel-demo-link';
+    demoLink.textContent = 'Watch Demo ↗';
+    demoLink.target = '_blank';
+    demoLink.rel = 'noopener noreferrer';
+    demoLink.hidden = true;
+
+    projectLink.insertAdjacentElement('afterend', demoLink);
+  }
+
   let active = 0;
 
   function renderWheel() {
@@ -153,9 +174,11 @@
 
       card.className = 'wheel-card';
       card.href = project.url;
+      card.target = '_blank';
+      card.rel = 'noopener noreferrer';
       card.setAttribute(
         'aria-label',
-        `Open ${project.title} project`
+        `Open ${project.title} project on GitHub`
       );
 
       const offset = index - active;
@@ -225,6 +248,22 @@
     if (projectLink) {
       projectLink.href = current.url;
       projectLink.textContent = 'Explore project ↗';
+      projectLink.target = '_blank';
+      projectLink.rel = 'noopener noreferrer';
+    }
+
+    if (demoLink) {
+      if (current.demoUrl) {
+        demoLink.href = current.demoUrl;
+        demoLink.hidden = false;
+        demoLink.setAttribute(
+          'aria-label',
+          `Watch the ${current.title} product demo on Loom`
+        );
+      } else {
+        demoLink.hidden = true;
+        demoLink.removeAttribute('href');
+      }
     }
   }
 
