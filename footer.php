@@ -1,0 +1,1 @@
+<footer class="footer"><div class="wrap footer-inner"><span>© <?php echo esc_html( gmdate( 'Y' ) ); ?> SAYAN DHAR</span><span>BUILT WITH WORDPRESS · SHILLONG, INDIA</span><a href="#top">BACK TO TOP ↑</a></div></footer><?php wp_footer(); ?></body></html>

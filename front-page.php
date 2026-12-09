@@ -1,0 +1,23 @@
+<?php get_header(); ?>
+<main id="top">
+<section class="hero"><div class="wrap">
+<div class="hero-top"><span>INDEPENDENT DEVELOPER / SHILLONG, INDIA</span><span>AVAILABLE FOR LEARNING & COLLABORATION ↘</span></div>
+<div class="hero-orb" aria-hidden="true"></div>
+<h1 class="hero-title"><span>SAYAN</span><span class="outline">DHAR.</span></h1>
+<div class="hero-bottom"><p class="hero-intro"><strong>I build useful digital experiences.</strong><br>Exploring the intersection of web engineering, product thinking and thoughtful design.</p><span class="hero-index">PORTFOLIO / 2026—27<br>SCROLL TO EXPLORE ↓</span></div>
+</div></section>
+<section class="about-stage" id="about"><div class="about-sticky"><div class="about-bg"></div><div class="about-copy"><p>THE PERSON BEHIND THE BUILDS</p><h2>Curiosity<br>into craft.</h2></div><div class="about-media" id="about-media" role="img" aria-label="Abstract monochrome Sayan Dhar monogram"></div><div class="about-caption"><span>01 / ABOUT</span><span>SCROLL TO REVEAL</span></div></div></section>
+<section class="section projects-section" id="work"><div class="wrap">
+<div class="section-head"><div><span class="eyebrow">02 / SELECTED WORK</span><h2 class="section-title">A few things<br>I've built.</h2></div><p class="section-note">Independent projects, experiments and practical software. Select a project to explore the process and implementation.</p></div>
+<div class="projects-topline"><span class="eyebrow">PROJECT INDEX</span><span class="eyebrow">DRAG / USE ARROWS TO EXPLORE</span></div>
+<div class="wheel-shell"><div class="wheel-stage" id="project-wheel" aria-label="Interactive project selector"></div><div class="wheel-info" aria-live="polite"><span class="wheel-count" id="wheel-count">01 / 03</span><h3 id="wheel-title">Relaybox</h3><p id="wheel-description">A full-stack webhook inbox for receiving, inspecting, filtering and replaying webhook events.</p><div class="wheel-controls"><button type="button" id="wheel-prev" aria-label="Previous project">←</button><button type="button" id="wheel-next" aria-label="Next project">→</button></div><a class="wheel-link" id="wheel-link" href="https://github.com/stolencenturies/relaybox">Explore project ↗</a></div></div>
+</div></section>
+<section class="section timeline" id="experience"><div class="wrap"><div class="section-head"><div><span class="eyebrow">03 / THE JOURNEY</span><h2 class="section-title">Learning in<br>public.</h2></div><p class="section-note">A work-in-progress timeline. This is a learning journey, not a list of invented professional roles.</p></div>
+<div class="timeline-track"><article class="timeline-item"><span class="dot"></span><span class="year">FOUNDATIONS</span><h3>Learning<br>the web.</h3><p>Building foundations in programming, frontend development and the WordPress ecosystem.</p></article><article class="timeline-item"><span class="dot"></span><span class="year">PROJECT BUILDING</span><h3>From idea<br>to product.</h3><p>Creating independent projects such as Relaybox, PokéCafé, WalletFlow and Everwell Clinic.</p></article><article class="timeline-item"><span class="dot"></span><span class="year">NEXT CHAPTER</span><h3>Build. Test.<br>Ship.</h3><p>Deepening full-stack skills, exploring AI integrations and learning through real feedback.</p></article></div>
+</div></section>
+<section class="section" id="stack"><div class="wrap"><div class="section-head"><div><span class="eyebrow">04 / TOOLKIT</span><h2 class="section-title">Tools of<br>the trade.</h2></div><p class="section-note">A growing toolkit. Skill levels vary; the focus is on learning by building and documenting the work.</p></div>
+<div class="stack-grid"><div class="stack-cell"><b>WordPress</b><span>CMS / PHP</span></div><div class="stack-cell"><b>React</b><span>Frontend</span></div><div class="stack-cell"><b>TypeScript</b><span>JavaScript ecosystem</span></div><div class="stack-cell"><b>JavaScript</b><span>Web interactions</span></div><div class="stack-cell"><b>PHP</b><span>WordPress development</span></div><div class="stack-cell"><b>HTML / CSS</b><span>Web foundations</span></div><div class="stack-cell"><b>Python</b><span>Programming fundamentals</span></div><div class="stack-cell"><b>Git / GitHub</b><span>Version control</span></div></div>
+</div></section>
+<section class="section contact-section" id="contact"><div class="wrap contact-layout"><div><span class="eyebrow">05 / CONTACT</span><h2 class="contact-title">Let's<br>connect.</h2><p>Have a project idea, feedback or an opportunity to learn together? Send a message.</p><p class="eyebrow">GITHUB · LINKEDIN · SHILLONG, INDIA</p></div><div><?php echo do_shortcode( '[sayan_echo_contact]' ); ?></div></div></section>
+</main>
+<?php get_footer(); ?>

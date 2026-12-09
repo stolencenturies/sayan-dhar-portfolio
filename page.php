@@ -1,0 +1,1 @@
+<?php get_header(); ?><main class="page-wrap"><div class="wrap"><?php while ( have_posts() ) : the_post(); ?><span class="eyebrow">SAYAN DHAR / NOTES</span><h1><?php the_title(); ?></h1><article class="content"><?php the_content(); ?></article><?php endwhile; ?></div></main><?php get_footer(); ?>
