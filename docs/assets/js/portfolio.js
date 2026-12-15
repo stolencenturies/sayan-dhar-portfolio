@@ -46,7 +46,8 @@
       excerpt:
         'An independently built digital product studio powered by a custom WordPress theme and PHP plugin, with project management, structured content and a validated contact workflow.',
       url: 'https://github.com/stolencenturies/forge-studio',
-      image: 'assets/projects/forge/01-forge-homepage.webp'
+      image: 'assets/projects/forge/01-forge-homepage.webp',
+      demoUrl: 'https://www.loom.com/share/c43d34a951104606ad624f1412948cc0'
     }
   ];
 
