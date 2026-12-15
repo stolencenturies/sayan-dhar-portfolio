@@ -1,4 +1,3 @@
-
 <?php
 if ( ! defined( 'ABSPATH' ) ) {
     exit;
@@ -93,44 +92,52 @@ add_action( 'init', 'sayan_echo_register_project_type' );
 /**
  * Project data for the interactive homepage wheel.
  */
+
 function sayan_echo_project_data() {
     $base = get_template_directory_uri();
 
     return array(
         array(
-            'title'   => 'Relaybox',
+            'title' => 'Relaybox',
             'excerpt' => 'A full-stack webhook inbox for receiving, inspecting, filtering and replaying webhook events. Built with React, TypeScript, Node.js and Express.',
-            'url'     => 'https://github.com/stolencenturies/relaybox',
-            'image'   => $base . '/assets/projects/relaybox/01-event-inbox.PNG',
-            'year'    => '2026',
+            'url' => 'https://github.com/stolencenturies/relaybox',
+            'image' => $base . '/assets/projects/relaybox/01-event-inbox.PNG',
+            'year' => '2026',
         ),
 
         array(
-            'title'   => 'Everwell Clinic',
+            'title' => 'FORGE',
+            'excerpt' => 'An independently designed digital product studio built with a custom WordPress theme, PHP plugin and AI-assisted development workflow.',
+            'url' => home_url( '/work/forge-digital-product-studio/' ),
+            'image' => $base . '/assets/projects/forge/01-forge-homepage.webp',
+            'year' => '2026',
+        ),
+
+        array(
+            'title' => 'Everwell Clinic',
             'excerpt' => 'A custom WordPress clinic website with a private enquiry workflow and admin dashboard.',
-            'url'     => 'https://github.com/stolencenturies/everwell-clinic',
+            'url' => 'https://github.com/stolencenturies/everwell-clinic',
             'image' => $base . '/assets/projects/everwell-clinic/01-homepage.webp',
-            'year'    => '2026',
+            'year' => '2026',
         ),
 
         array(
-            'title'   => 'WalletFlow',
+            'title' => 'WalletFlow',
             'excerpt' => 'A React and TypeScript sample crypto dashboard with simulated transactions, wallet interactions and data visualization.',
-            'url'     => 'https://github.com/stolencenturies/WalletFlow',
+            'url' => 'https://github.com/stolencenturies/WalletFlow',
             'image' => $base . '/assets/projects/walletflow/01-dashboard.webp',
-            'year'    => '2026',
+            'year' => '2026',
         ),
 
         array(
-            'title'   => 'PokéCafé',
+            'title' => 'PokéCafé',
             'excerpt' => 'A cozy interactive Pokémon café experience built with HTML, CSS and JavaScript, featuring searchable cards and interactive details.',
-            'url'     => 'https://github.com/stolencenturies/pokecafe-portfolio',
+            'url' => 'https://github.com/stolencenturies/pokecafe-portfolio',
             'image' => $base . '/assets/projects/pokecafe/01-homepage.webp',
-            'year'    => '2026',
+            'year' => '2026',
         ),
     );
 }
-
 
 /**
  * Contact form shortcode.
