@@ -1,4 +1,3 @@
-
 (() => {
   'use strict';
 
@@ -23,7 +22,7 @@
         'A custom WordPress clinic website with a private enquiry workflow and admin dashboard.',
       url: 'https://github.com/stolencenturies/everwell-clinic',
       demoUrl:
-      'https://www.loom.com/share/d92edfe53e0b4b1cb6fef74fe237cf55',
+        'https://www.loom.com/share/d92edfe53e0b4b1cb6fef74fe237cf55',
       image: 'assets/projects/everwell-clinic/01-homepage.webp'
     },
     {
@@ -32,7 +31,7 @@
         'A React and TypeScript sample crypto dashboard with simulated transactions, wallet interactions and data visualization.',
       url: 'https://github.com/stolencenturies/WalletFlow',
       demoUrl:
-    'https://www.loom.com/share/967b06e85fb240d7864d50c83a8f2fd2',
+        'https://www.loom.com/share/967b06e85fb240d7864d50c83a8f2fd2',
       image: 'assets/projects/walletflow/01-dashboard.webp'
     },
     {
@@ -41,6 +40,13 @@
         'A cozy interactive Pokémon café experience built with HTML, CSS and JavaScript, featuring searchable cards and interactive details.',
       url: 'https://github.com/stolencenturies/pokecafe-portfolio',
       image: 'assets/projects/pokecafe/01-homepage.webp'
+    },
+    {
+      title: 'FORGE',
+      excerpt:
+        'An independently built digital product studio powered by a custom WordPress theme and PHP plugin, with project management, structured content and a validated contact workflow.',
+      url: 'https://github.com/stolencenturies/forge-studio',
+      image: 'assets/projects/forge/01-forge-homepage.webp'
     }
   ];
 
@@ -140,7 +146,7 @@
     renderAbout();
   }
 
-  // Four-project interactive wheel.
+  // Five-project interactive wheel.
   const wheel = document.getElementById('project-wheel');
   const title = document.getElementById('wheel-title');
   const description = document.getElementById('wheel-description');
