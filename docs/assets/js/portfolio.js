@@ -32,6 +32,7 @@
       url: 'https://github.com/stolencenturies/WalletFlow',
       demoUrl:
         'https://www.loom.com/share/967b06e85fb240d7864d50c83a8f2fd2',
+        liveUrl: 'https://wallet-flow-lovat.vercel.app',
       image: 'assets/projects/walletflow/01-dashboard.webp'
     },
     {
