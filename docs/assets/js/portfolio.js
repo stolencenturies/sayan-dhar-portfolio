@@ -1,4 +1,4 @@
-(() => {
+﻿(() => {
   'use strict';
 
   const reduceMotion = window.matchMedia(
@@ -35,14 +35,16 @@
       image: 'assets/projects/walletflow/01-dashboard.webp'
     },
     {
-      title: 'PokéCafé',
+      title: 'PokeCafe',
       excerpt:
-        'A cozy interactive Pokémon café experience built with HTML, CSS and JavaScript, featuring searchable cards and interactive details.',
+        'A cozy interactive Pokemon cafe experience built with HTML, CSS and JavaScript, featuring searchable cards and interactive details.',
       url: 'https://github.com/stolencenturies/pokecafe-portfolio',
+      liveUrl: 'https://stolencenturies.github.io/pokecafe-portfolio/',
       image: 'assets/projects/pokecafe/01-homepage.webp'
     },
     {
       title: 'FORGE',
+      liveUrl: 'https://stolencenturies.github.io/forge-studio-showcase/',
       excerpt:
         'An independently built digital product studio powered by a custom WordPress theme and PHP plugin, with project management, structured content and a validated contact workflow.',
       url: 'https://github.com/stolencenturies/forge-studio',
@@ -161,12 +163,25 @@
     demoLink = document.createElement('a');
     demoLink.id = 'wheel-demo-link';
     demoLink.className = 'wheel-demo-link';
-    demoLink.textContent = 'Watch Demo ↗';
+    demoLink.textContent = 'Watch Demo â†—';
     demoLink.target = '_blank';
     demoLink.rel = 'noopener noreferrer';
     demoLink.hidden = true;
 
     projectLink.insertAdjacentElement('afterend', demoLink);
+  }
+
+  let liveLink = document.getElementById('wheel-live-link');
+
+  if (demoLink && !liveLink) {
+    liveLink = document.createElement('a');
+    liveLink.id = 'wheel-live-link';
+    liveLink.className = 'wheel-demo-link';
+    liveLink.textContent = 'Visit Live Site ↗';
+    liveLink.target = '_blank';
+    liveLink.rel = 'noopener noreferrer';
+    liveLink.hidden = true;
+    demoLink.insertAdjacentElement('afterend', liveLink);
   }
 
   let active = 0;
@@ -254,7 +269,7 @@
 
     if (projectLink) {
       projectLink.href = current.url;
-      projectLink.textContent = 'Explore project ↗';
+      projectLink.textContent = 'Explore project â†—';
       projectLink.target = '_blank';
       projectLink.rel = 'noopener noreferrer';
     }
@@ -270,6 +285,17 @@
       } else {
         demoLink.hidden = true;
         demoLink.removeAttribute('href');
+      }
+    }
+
+    if (liveLink) {
+      if (current.liveUrl) {
+        liveLink.href = current.liveUrl;
+        liveLink.hidden = false;
+        liveLink.setAttribute('aria-label', `Visit the ${current.title} live website`);
+      } else {
+        liveLink.hidden = true;
+        liveLink.removeAttribute('href');
       }
     }
   }
@@ -313,3 +339,7 @@
     renderWheel();
   }
 })();
+
+
+
+
